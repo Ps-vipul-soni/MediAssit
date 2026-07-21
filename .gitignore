@@ -1,0 +1,23 @@
+.env
+/data/vector_store/*
+/data/uploads/*
+__pycache__
+venv/
+*.pyc
+
+# Test and evaluation outputs
+eval_results.txt
+eval_results_utf8.txt
+
+# Temporary local testing files
+docs.json
+
+# PyVis generated graphs and assets
+test_graph.html
+output_graph.html
+lib/
+
+# Local databases and auto-generated data files
+/data/*.db
+/data/*.json
+/data/graphs/*

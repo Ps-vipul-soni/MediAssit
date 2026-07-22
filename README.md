@@ -176,7 +176,3 @@ MediAssit/
 ## Disclaimer
 
 MediAssist AI is an educational and informational tool. It is **not** a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider with questions about a medical condition.
-
-## License
-
-_Add a license (e.g. MIT) here if you intend this project to be reused by others._
